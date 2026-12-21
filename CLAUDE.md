@@ -40,3 +40,6 @@ lives in those scripts because Woodpecker does not rewrite `$` variables in scri
 the scripts report Gitea's status and response body when a request fails. The tumbletrove plugin's bootstrap downloads these binaries by
 exact name (`woodpecker-ci-mcp-v<version>-{linux-x86_64,darwin-universal,windows-x86_64.exe}`),
 so do not rename artifacts without updating the plugin. Keep CHANGELOG.md up to date under `[Unreleased]`.
+
+## Guardrails & Verification
+- [REVIEW.md](REVIEW.md) · [CODEOWNERS](CODEOWNERS) · [.claude/settings.json](.claude/settings.json) · [.claude/skills/verify/SKILL.md](.claude/skills/verify/SKILL.md)
